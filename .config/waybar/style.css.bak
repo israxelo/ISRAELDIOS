@@ -1,0 +1,128 @@
+/* Waybar style - MÍNIMO y 100% compatible con motor CSS limitado */
+
+/* Panel principal */
+#waybar {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 18px;
+    color: #d2d3d8;
+    background: rgba(28, 28, 28, 0.55);
+    border: 1px solid rgba(0, 0, 0, 0.45);
+    margin: 0;
+    padding: 2px 1px;
+}
+
+/* Módulos generales */
+#waybar > * {
+    margin: 4px 6px;
+    padding: 6px 10px;
+    background: rgba(24, 24, 24, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    color: #d2d3d8;
+    border-radius: 10px;
+}
+
+/* WORKSPACES */
+#workspaces {
+    padding: 4px 6px;
+    margin-left: 10px;
+   /* background: rgba(24, 24, 24, 0.55);*/
+    border-radius: 10px;
+}
+
+#workspaces button {
+    padding: 5px 8px;
+    margin-right: 6px;
+    background: transparent;
+    color: #797979;;
+    border: none;
+    border-radius: 8px;
+    min-width: 28px;
+}
+
+/* Hover y estados */
+#workspaces button:hover {
+    background: rgba(205,214,244,0.06);
+    color: #11111b;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+    color: #d2d3d8;
+    background: rgba(234,160,172,0.12);
+    border-radius: 10px;
+}
+
+#workspaces button.urgent {
+    color: #11111b;
+    background: rgba(166,227,161,0.18);
+}
+
+/* WINDOW */
+#window {
+    margin-left: 48px;
+    margin-right: 48px;
+    border-radius: 10px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* CLOCK */
+#clock {
+    color: #d2d3d8;
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+/* Módulos pequeños */
+#battery,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#backlight,
+#tray {
+    margin-right: 8px;
+    padding: 6px 10px;
+    border-radius: 10px;
+}
+
+/* Backlight */
+#backlight {
+    border-radius: 10px 0 0 10px;
+}
+
+/* Tray */
+#tray {
+    margin-right: 10px;
+}
+
+/* CPU / MEMORY radios */
+#cpu {
+    border-radius: 0 10px 10px 0;
+}
+
+#memory {
+    border-radius: 10px 0 0 10px;
+}
+
+/* Pulseaudio */
+#pulseaudio {
+    border-left: 0;
+    border-right: 0;
+}
+
+#pulseaudio.microphone {
+    border-radius: 0 10px 10px 0;
+    margin-right: 6px;
+}
+
+/* Textos e iconos (propiedades simples y seguras) */
+#waybar .label,
+#waybar .icon {
+    color: #d2d3d8;
+    font-weight: 600;
+}
+
+/* FIN - sin @rules ni propiedades no soportadas */
